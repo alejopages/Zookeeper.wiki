@@ -1,5 +1,5 @@
 # Zookeeper
-Note: this has been deprecated, users are encouraged to use the official zooniverse cli project management tool [Panoptes](https://github.com/zooniverse/Panoptes.git)
+Note: There is an official zooniverse cli project management tool [Panoptes](https://github.com/zooniverse/Panoptes.git)
 ```
 $ python Zookeeper.py
 Usage: Zookeeper.py [OPTIONS] COMMAND [ARGS]...
