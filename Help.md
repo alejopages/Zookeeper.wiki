@@ -17,15 +17,11 @@ Commands:
 
 Zookeeper is a command line interface designed to aid in [Zooniverse](https://www.zooniverse.org/about "About Zooniverse") project management. This cli can upload images, generate image manifests and download annotation exports from zooniverse. 
 
-# Dependencies
-To use Zookeeper you must have the panoptes-client api installed as well as click. <br/> 
+# Installation
+Zookeeper is pip installable, to install run the following command <br/> 
 <br/>
 ``` 
-pip install panoptes-client click
-```
-or
-```
-conda install panoptes-client click
+pip install zookeeper
 ```
 
 # Actions:
